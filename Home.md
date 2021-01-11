@@ -1,6 +1,6 @@
 # **Welcome to the Official Smart ReTeach wiki!**
 
-<img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.al-fanarmedia.org%2F2020%2F08%2Fsorry-not-sorry-online-teaching-is-here-to-stay%2F&psig=AOvVaw12-r32QkqcGKiFvpgZ6hq5&ust=1610490961409000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPi6pMX4lO4CFQAAAAAdAAAAABAD" />
+<img src="https://s3.amazonaws.com/media.al-fanarmedia.org/wp-content/uploads/2020/08/18150410/iStock-869155894-1591301228.jpg" />
 
 # **What we are trying to solve:**
 

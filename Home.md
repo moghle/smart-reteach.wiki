@@ -2,9 +2,6 @@
 
 <img src="https://s3.amazonaws.com/media.al-fanarmedia.org/wp-content/uploads/2020/08/18150410/iStock-869155894-1591301228.jpg" />
 
-# **What we are trying to solve:**
+# **What are we trying to solve:**
 
-The idea of our project is to make a website for students to watch lectures in an easy and practical way. 
-We know how hard was to keep tracking all the recorded lectures and exercises on our platform and we did a small survey and saw that there is a lot of educational institutions that are struggling with the same issue (they weren’t ready for the new situation that is caused by corona pandemic). 
-
-In our project, we want to create a website that is satisfying this need where it would be along with some features like knowing how much progress you have made, advanced video player, two interactive interfaces for lecturers and students in order to make it easier for the users to manage ([check the full list of features from here](https://github.com/moghle/smart-reteach/wiki/Features)).
+The COVID-19 epidemic has forced universities and schools around the world to close their campuses indefinitely and transfer their educational activities to online platforms. One can only imagine the impact when almost 1.6 billion children in 195 countries could not use their classrooms. No one was prepared for such a transition and that they would transfer students in their education to online learning through video calls, electronic books, online assignments and more. The presence of COVID-19 will directly and permanently change education in the future. And even after a whole year of this pandemic, you will see that many educational institutions still have a hard time with the new transition. We have not found an effective tool that meets the requirements of them; and thus, we want to create a site that meets the needs for both the students and the lecturers, with some necessary features that benefit the whole learning process. We know what is missing because we were part of this situation and want to solve problems for us and for future generations. ([check the full list of features/requirements from here](https://github.com/moghle/smart-reteach/wiki/Requirements)).
